@@ -1,0 +1,1 @@
+{"version":3,"file":"sqlInjection.d.ts","sourceRoot":"","sources":["../../src/detectors/sqlInjection.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,IAAI,EAAE,MAAM,SAAS,CAAC;AAE/B,eAAO,MAAM,iBAAiB,EAAE,IAAI,EA8EnC,CAAC"}

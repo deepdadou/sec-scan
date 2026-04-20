@@ -1,0 +1,36 @@
+{
+  "name": "@mazhu/sec-scan",
+  "version": "1.0.0",
+  "description": "AI-powered code security scanner - detect API key leaks, SQL injection, XSS, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "sec-scan": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "prepublish": "npm run build"
+  },
+  "keywords": ["security", "scanner", "api-key", "sql-injection", "xss", "code-analysis"],
+  "author": "Mike Wang <mike@mazhu.dev>",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10",
+    "ora": "^5.4.1",
+    "sanitize-html": "^2.11.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.10.0",
+    "@types/sanitize-html": "^2.9.5",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

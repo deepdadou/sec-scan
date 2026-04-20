@@ -1,0 +1,1 @@
+{"version":3,"file":"sensitiveFiles.d.ts","sourceRoot":"","sources":["../../src/detectors/sensitiveFiles.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,IAAI,EAAE,MAAM,SAAS,CAAC;AAE/B,eAAO,MAAM,kBAAkB,EAAE,IAAI,EAmEpC,CAAC;AAGF,eAAO,MAAM,qBAAqB,EAAE;IAAE,OAAO,EAAE,MAAM,CAAC;IAAC,QAAQ,EAAE,MAAM,CAAC;IAAC,KAAK,EAAE,MAAM,CAAC;IAAC,WAAW,EAAE,MAAM,CAAA;CAAE,EAoB5G,CAAC"}

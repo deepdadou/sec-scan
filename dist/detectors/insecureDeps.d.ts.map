@@ -1,0 +1,1 @@
+{"version":3,"file":"insecureDeps.d.ts","sourceRoot":"","sources":["../../src/detectors/insecureDeps.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,IAAI,EAAE,MAAM,SAAS,CAAC;AAG/B,eAAO,MAAM,uBAAuB,EAAE,IAAI,EAgHzC,CAAC;AAGF,eAAO,MAAM,kBAAkB,EAAE;IAAE,IAAI,EAAE,MAAM,CAAC;IAAC,QAAQ,EAAE,MAAM,CAAC;IAAC,MAAM,EAAE,MAAM,CAAA;CAAE,EAWlF,CAAC"}
